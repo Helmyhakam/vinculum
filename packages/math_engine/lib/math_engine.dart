@@ -1,6 +1,11 @@
+export 'src/editor/editor.dart';
+export 'src/editor/slots.dart';
 export 'src/errors.dart';
 export 'src/limits.dart';
 export 'src/number/format.dart';
 export 'src/number/rational.dart';
 export 'src/number/surd.dart';
 export 'src/number/value.dart';
+export 'src/parser/ast.dart';
+export 'src/parser/lexer.dart';
+export 'src/parser/parser.dart';
