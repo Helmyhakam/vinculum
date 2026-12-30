@@ -1,6 +1,7 @@
 export 'src/editor/editor.dart';
 export 'src/editor/slots.dart';
 export 'src/errors.dart';
+export 'src/eval/evaluator.dart';
 export 'src/limits.dart';
 export 'src/number/format.dart';
 export 'src/number/rational.dart';
